@@ -1,0 +1,106 @@
+/* === Map container === */
+#screen-nearest {
+  padding: 0;
+}
+
+#map-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* === Custom markers === */
+.marker-icon {
+  background: var(--primary);
+  border: 3px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 11px;
+}
+
+/* === Map popup === */
+.leaflet-popup-content-wrapper {
+  border-radius: 10px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+.map-popup {
+  cursor: pointer;
+}
+
+.map-popup h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 3px;
+}
+
+.map-popup p {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.map-popup-link {
+  font-size: 0.75rem;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* === User location marker === */
+.user-marker {
+  background: #3b82f6;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 6px rgba(59, 130, 246, 0.25), 0 2px 6px rgba(0,0,0,0.3);
+  animation: userPulse 2s infinite;
+}
+
+@keyframes userPulse {
+  0%, 100% { box-shadow: 0 0 0 6px rgba(59, 130, 246, 0.25), 0 2px 6px rgba(0,0,0,0.3); }
+  50% { box-shadow: 0 0 0 12px rgba(59, 130, 246, 0.1), 0 2px 6px rgba(0,0,0,0.3); }
+}
+
+/* === Route map (in route detail) === */
+.route-detail-map .leaflet-container {
+  border-radius: var(--radius);
+}
+
+/* === Locate button === */
+.btn-locate {
+  position: absolute;
+  bottom: 20px;
+  right: 16px;
+  z-index: 800;
+  width: 44px;
+  height: 44px;
+  background: var(--card);
+  border: none;
+  border-radius: 50%;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--primary);
+}
+
+.btn-locate:active {
+  background: #f0f0f0;
+}
+
+.btn-locate svg {
+  width: 22px;
+  height: 22px;
+}

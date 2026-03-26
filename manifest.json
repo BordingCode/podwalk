@@ -1,0 +1,27 @@
+{
+  "name": "Aarhus Music Walk",
+  "short_name": "Music Walk",
+  "description": "En historisk-musikalsk byvandring i Aarhus",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1a365d",
+  "background_color": "#1a365d",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

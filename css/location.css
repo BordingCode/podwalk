@@ -1,0 +1,271 @@
+/* === Location detail screen === */
+#screen-location {
+  padding: 0;
+}
+
+#location-content {
+  padding-bottom: 24px;
+}
+
+/* === Header image / placeholder === */
+.loc-header {
+  width: 100%;
+  height: 220px;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.loc-header img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.loc-header-placeholder {
+  color: var(--accent);
+  opacity: 0.4;
+}
+
+.loc-header-placeholder svg {
+  width: 64px;
+  height: 64px;
+}
+
+/* === Location body === */
+.loc-body {
+  padding: 20px 16px;
+}
+
+.loc-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin-bottom: 4px;
+}
+
+.loc-address {
+  font-size: 0.82rem;
+  color: var(--text-light);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.loc-address svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+/* === Short text === */
+.loc-short {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text);
+  margin-bottom: 16px;
+}
+
+/* === Facts box === */
+.loc-facts {
+  background: var(--bg);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+
+.loc-facts h3 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-light);
+  margin-bottom: 10px;
+}
+
+.loc-facts-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 14px;
+}
+
+.loc-fact-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.loc-fact-value {
+  font-size: 0.82rem;
+  color: var(--text);
+}
+
+/* === Long text (expandable) === */
+.loc-long-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 12px;
+}
+
+.loc-long-toggle svg {
+  width: 18px;
+  height: 18px;
+  transition: transform 0.25s;
+}
+
+.loc-long-toggle.expanded svg {
+  transform: rotate(180deg);
+}
+
+.loc-long-text {
+  display: none;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--text);
+  margin-bottom: 16px;
+}
+
+.loc-long-text.visible {
+  display: block;
+}
+
+.loc-long-text p {
+  margin-bottom: 12px;
+}
+
+.loc-long-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* === Audio player === */
+.loc-audio {
+  background: var(--primary);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+.loc-audio-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.7;
+}
+
+.loc-audio-header svg {
+  width: 16px;
+  height: 16px;
+}
+
+.loc-audio-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.audio-play-btn {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--primary-dark);
+  transition: transform 0.1s;
+}
+
+.audio-play-btn:active {
+  transform: scale(0.92);
+}
+
+.audio-play-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.audio-progress {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.audio-bar-container {
+  width: 100%;
+  height: 6px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 3px;
+  cursor: pointer;
+  position: relative;
+}
+
+.audio-bar {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 3px;
+  width: 0%;
+  transition: width 0.1s linear;
+}
+
+.audio-time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  opacity: 0.7;
+}
+
+/* === Mini map on location page === */
+.loc-map {
+  height: 160px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+
+/* === Directions button === */
+.loc-directions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 14px;
+  background: var(--accent);
+  color: var(--primary-dark);
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.loc-directions:active {
+  transform: scale(0.98);
+}
+
+.loc-directions svg {
+  width: 18px;
+  height: 18px;
+}
